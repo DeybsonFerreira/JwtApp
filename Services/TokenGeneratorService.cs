@@ -19,7 +19,7 @@ namespace jwtApp.Services
                 new("Id", userFind.Id.ToString()),
                 new("Name", userFind.Name),
                 new("Email", userFind.Email),
-                new("Resources", string.Join(",", userFind.Resources.Select(x=>x.Name)))
+                new("Resources", string.Join(",", userFind.Resources.Select(x=>x.Name))),
                 new("Role", "Admin"),
              };
             return claims;
